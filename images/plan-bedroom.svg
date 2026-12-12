@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 2100 1400" role="img" aria-labelledby="name summary">
+<title id="name">Спальня с картиной над изголовьем. План расстановки мебели</title>
+<desc id="summary">Пример спальни 4800 на 3400 миллиметров. Окно слева от двуспальной кровати. Справа подвесная тумба и встроенный шкаф.</desc>
+<rect width="2100" height="1400" fill="#ffffff"/>
+<g transform="translate(322.94 185) scale(0.3029411764705882)" >
+<!-- Схема раскладки напольного покрытия -->
+<path d="M0 0H4800M1650 0V220M3300 0V220M0 220H4800M1100 220V440M2750 220V440M4400 220V440M0 440H4800M550 440V660M2200 440V660M3850 440V660M0 660H4800M1650 660V880M3300 660V880M0 880H4800M1100 880V1100M2750 880V1100M4400 880V1100M0 1100H4800M550 1100V1320M2200 1100V1320M3850 1100V1320M0 1320H4800M1650 1320V1540M3300 1320V1540M0 1540H4800M1100 1540V1760M2750 1540V1760M4400 1540V1760M0 1760H4800M550 1760V1980M2200 1760V1980M3850 1760V1980M0 1980H4800M1650 1980V2200M3300 1980V2200M0 2200H4800M1100 2200V2420M2750 2200V2420M4400 2200V2420M0 2420H4800M550 2420V2640M2200 2420V2640M3850 2420V2640M0 2640H4800M1650 2640V2860M3300 2640V2860M0 2860H4800M1100 2860V3080M2750 2860V3080M4400 2860V3080M0 3080H4800M550 3080V3300M2200 3080V3300M3850 3080V3300M0 3300H4800M1650 3300V3400M3300 3300V3400" stroke="#e6e3dd" stroke-width="4.13" fill="none" />
+<!-- Стены, окно и входная дверь -->
+<rect x="-145.24" y="-145.24" width="5090.49" height="145.24" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="4800" y="0" width="145.24" height="3400" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="-145.24" y="0" width="145.24" height="420" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="-145.24" y="2620" width="145.24" height="780" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<g transform="matrix(0 1 1 0 0 0)" >
+<rect x="420" y="-145.24" width="2200" height="145.24" rx="0" fill="#ffffff" stroke="#292b2d" stroke-width="7.92" />
+<rect x="420" y="-116.19" width="2200" height="87.15" rx="0" fill="#edf0f0" stroke="#55595b" stroke-width="6.6" />
+<path d="M420 -72.62L2620 -72.62" stroke="#55595b" stroke-width="6.6" fill="none" />
+<rect x="400" y="-116.19" width="40" height="87.15" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="1133.33" y="-116.19" width="40" height="87.15" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="1866.67" y="-116.19" width="40" height="87.15" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="2600" y="-116.19" width="40" height="87.15" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+</g>
+<rect x="-145.24" y="3400" width="3645.24" height="145.24" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<rect x="4400" y="3400" width="545.24" height="145.24" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="3.3" />
+<g transform="translate(78 116) scale(1 1)" >
+<path d="M0 0q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50" stroke="#888781" stroke-width="6.6" fill="none" />
+</g>
+<g transform="translate(78 2240) scale(1 1)" >
+<path d="M0 0q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50q145 25 0 50t0 50" stroke="#888781" stroke-width="6.6" fill="none" />
+</g>
+<rect x="3500" y="3400" width="37" height="145.24" rx="0" fill="#f6f5f2" stroke="#292b2d" stroke-width="7.26" />
+<rect x="4363" y="3400" width="37" height="145.24" rx="0" fill="#f6f5f2" stroke="#292b2d" stroke-width="7.26" />
+<rect x="4326" y="2574" width="37" height="826" rx="0" fill="#ffffff" stroke="#292b2d" stroke-width="10.56" />
+<path d="M3537 3400A826 826 0 0 1 4363 2574" stroke="#55595b" stroke-width="5.94" fill="none" />
+<path d="M4300 2638L4387 2638" stroke="#55595b" stroke-width="13.86" fill="none" />
+<!-- Встроенный шкаф вдоль правой стены -->
+<rect x="4200" y="0" width="600" height="2200" rx="0" fill="#f2dfbe" stroke="#b1792b" stroke-width="9.9" />
+<rect x="4248" y="18" width="532" height="514" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="6.6" />
+<path d="M4248 18L4780 532" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M4780 18L4248 532" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<rect x="4248" y="568" width="532" height="514" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="6.6" />
+<path d="M4248 568L4780 1082" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M4780 568L4248 1082" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<rect x="4248" y="1118" width="532" height="514" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="6.6" />
+<path d="M4248 1118L4780 1632" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M4780 1118L4248 1632" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<rect x="4248" y="1668" width="532" height="514" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="6.6" />
+<path d="M4248 1668L4780 2182" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M4780 1668L4248 2182" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M4226 0L4226 2200" stroke="#b1792b" stroke-width="6.6" fill="none" />
+<!-- Мягкое изголовье, двуспальная кровать и прикроватная тумба -->
+<rect x="730" y="28" width="2610" height="122" rx="33" fill="#f2dfbe" stroke="#b1792b" stroke-width="10.56" />
+<rect x="866" y="2" width="1720" height="25" rx="0" fill="#ddd1b9" stroke="#b1792b" stroke-width="7.59" />
+<rect x="776" y="150" width="1848" height="2050" rx="50" fill="#eedbb7" stroke="#b1792b" stroke-width="10.23" />
+<rect x="800" y="150" width="1800" height="2000" rx="36" fill="#fff9ee" stroke="#b1792b" stroke-width="7.92" />
+<g transform="translate(1260 437)" >
+<path d="M-410 -238Q-18 -177 410 -238Q385 -41 410 221Q123 201 -410 221Q-382 5 -410 -238Z" stroke="#b1792b" stroke-width="7.92" fill="#fffdf9" />
+<path d="M-380 -209Q-18 -155 380 -209Q356 -41 380 194Q124 177 -380 194Q-356 5 -380 -209Z" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M-410 -238L-286 -157M410 -238L303 -179M-410 221L-308 160M410 221L313 148" stroke="#c5aa7b" stroke-width="4.95" fill="none" />
+</g>
+<g transform="translate(2140 437)" >
+<path d="M-410 -238Q-18 -177 410 -238Q385 -41 410 221Q123 201 -410 221Q-382 5 -410 -238Z" stroke="#b1792b" stroke-width="7.92" fill="#fffdf9" />
+<path d="M-380 -209Q-18 -155 380 -209Q356 -41 380 194Q124 177 -380 194Q-356 5 -380 -209Z" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M-410 -238L-286 -157M410 -238L303 -179M-410 221L-308 160M410 221L313 148" stroke="#c5aa7b" stroke-width="4.95" fill="none" />
+</g>
+<path d="M798 657Q1333 720 1770 673T2602 666L2610 2115Q2600 2168 2546 2168H845Q793 2168 790 2115Z" stroke="#b1792b" stroke-width="8.25" fill="#fff7e6" />
+<path d="M779 623Q1313 686 1770 639T2620 635L2620 886Q2210 837 1770 894T779 869Z" stroke="#b1792b" stroke-width="7.92" fill="#f2dfbe" />
+<path d="M803 844Q1260 904 1770 865T2588 859" stroke="#c5aa7b" stroke-width="5.28" fill="none" />
+<path d="M1730 1560Q2010 1630 2280 1580T2645 1620L2700 2210Q2360 2140 2150 2190T1740 2225Z" stroke="#b1792b" stroke-width="8.25" fill="#ead2a3" />
+<path d="M1772 1636Q2230 1720 2609 1665M1790 2178Q2230 2102 2650 2145M1850 1810Q2020 1800 2170 1835M2430 1960Q2510 1941 2560 1960" stroke="#c5aa7b" stroke-width="5.61" fill="none" />
+<path d="M1760 2219.98l4 55M1784 2219.78l4 55M1808 2219.37l4 55M1832 2218.74l4 55M1856 2217.9l4 55M1880 2216.86l4 55M1904 2215.63l4 55M1928 2214.21l4 55M1952 2212.61l4 55M1976 2210.84l4 55M2000 2208.92l4 55M2024 2206.85l4 55M2048 2204.66l4 55M2072 2202.36l4 55M2096 2199.95l4 55M2120 2197.47l4 55M2144 2194.92l4 55M2168 2192.33l4 55M2192 2189.7l4 55M2216 2187.07l4 55M2240 2184.44l4 55M2264 2181.83l4 55M2288 2179.27l4 55M2312 2176.76l4 55M2336 2174.34l4 55M2360 2172l4 55M2384 2169.77l4 55M2408 2167.67l4 55M2432 2165.71l4 55M2456 2163.89l4 55M2480 2162.24l4 55M2504 2160.77l4 55M2528 2159.48l4 55M2552 2158.38l4 55M2576 2157.48l4 55M2600 2156.79l4 55M2624 2156.32l4 55M2648 2156.05l4 55M2672 2156.01l4 55M2696 2156.18l4 55" stroke="#b1792b" stroke-width="5.12" fill="none" />
+<rect x="2680" y="150" width="620" height="403" rx="13" fill="#f2dfbe" stroke="#b1792b" stroke-width="9.9" />
+<path d="M2680 532L3300 532" stroke="#b1792b" stroke-width="5.94" fill="none" />
+<g transform="translate(2734 262) rotate(-9)" >
+<rect x="0" y="0" width="172" height="212" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="6.6" />
+<path d="M20.64 0L20.64 212" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<circle cx="2835" cy="349" r="68" fill="#fff9ee" stroke="#b1792b" stroke-width="5.61" />
+<circle cx="2835" cy="349" r="48" fill="#f2dfbe" stroke="#b1792b" stroke-width="4.95" />
+<circle cx="3110" cy="340" r="76.14" fill="#f2dfbe" stroke="#b1792b" stroke-width="7.92" />
+<g transform="translate(3110 340) rotate(0)" >
+<path d="M0 0 Q-58.43 -75.8 0 -157.92 Q52.11 -86.86 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -104.23" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<g transform="translate(3110 340) rotate(51.43)" >
+<path d="M0 0 Q-51.26 -66.5 0 -138.54 Q45.72 -76.2 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -91.44" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<g transform="translate(3110 340) rotate(102.86)" >
+<path d="M0 0 Q-46.17 -59.9 0 -124.8 Q41.18 -68.64 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -82.37" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<g transform="translate(3110 340) rotate(154.29)" >
+<path d="M0 0 Q-54.83 -71.13 0 -148.18 Q48.9 -81.5 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -97.8" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<g transform="translate(3110 340) rotate(205.71)" >
+<path d="M0 0 Q-57.39 -74.46 0 -155.12 Q51.19 -85.31 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -102.38" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<g transform="translate(3110 340) rotate(257.14)" >
+<path d="M0 0 Q-47.99 -62.26 0 -129.72 Q42.81 -71.34 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -85.61" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<g transform="translate(3110 340) rotate(308.57)" >
+<path d="M0 0 Q-48.16 -62.48 0 -130.17 Q42.96 -71.59 0 0Z" stroke="#b1792b" stroke-width="6.27" fill="#fff9ee" />
+<path d="M0 0L0 -85.91" stroke="#b1792b" stroke-width="4.62" fill="none" />
+</g>
+<!-- Размерные линии, мм -->
+<path d="M-42.91 -330.1L4842.91 -330.1" stroke="#55595b" stroke-width="6.27" fill="none" />
+<path d="M0 -178.25L0 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M-26.41 -303.69L26.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<path d="M800 -178.25L800 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M773.59 -303.69L826.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<text x="400" y="-363.11" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">800</text>
+<path d="M2600 -178.25L2600 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M2573.59 -303.69L2626.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<text x="1700" y="-363.11" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">1800</text>
+<path d="M4200 -178.25L4200 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M4173.59 -303.69L4226.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<text x="3400" y="-363.11" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">1600</text>
+<path d="M4800 -178.25L4800 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M4773.59 -303.69L4826.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<text x="4500" y="-363.11" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">600</text>
+<path d="M-42.91 3730.1L4842.91 3730.1" stroke="#e1961b" stroke-width="9.24" fill="none" />
+<path d="M0 3578.25L0 3779.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M-26.41 3756.5L26.41 3703.69" stroke="#e1961b" stroke-width="15.84" fill="none" />
+<path d="M4800 3578.25L4800 3779.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M4773.59 3756.5L4826.41 3703.69" stroke="#e1961b" stroke-width="15.84" fill="none" />
+<text x="2400" y="3870.98" font-family="Arial, Helvetica, sans-serif" font-size="141.94" text-anchor="middle" fill="#292b2d" font-weight="600">4800</text>
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M-42.91 -330.1L3442.91 -330.1" stroke="#55595b" stroke-width="6.27" fill="none" />
+<path d="M0 -178.25L0 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M-26.41 -303.69L26.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<path d="M420 -178.25L420 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M393.59 -303.69L446.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<g transform="translate(210 -363.11) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">420</text>
+</g>
+<path d="M2620 -178.25L2620 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M2593.59 -303.69L2646.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<g transform="translate(1520 -363.11) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">2200</text>
+</g>
+<path d="M3400 -178.25L3400 -379.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M3373.59 -303.69L3426.41 -356.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<g transform="translate(3010 -363.11) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">780</text>
+</g>
+</g>
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M-42.91 5130.1L3442.91 5130.1" stroke="#e1961b" stroke-width="9.24" fill="none" />
+<path d="M0 4978.25L0 5179.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M-26.41 5156.5L26.41 5103.69" stroke="#e1961b" stroke-width="15.84" fill="none" />
+<path d="M3400 4978.25L3400 5179.61" stroke="#aaa69c" stroke-width="4.95" fill="none" />
+<path d="M3373.59 5156.5L3426.41 5103.69" stroke="#e1961b" stroke-width="15.84" fill="none" />
+<g transform="translate(1700 5270.98) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="141.94" text-anchor="middle" fill="#292b2d" font-weight="600">3400</text>
+</g>
+</g>
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M107.09 3689.9L2192.91 3689.9" stroke="#55595b" stroke-width="6.27" fill="none" />
+<path d="M150 3359.81L150 3739.42" stroke="#888781" stroke-width="4.95" fill="none" />
+<path d="M123.59 3716.31L176.41 3663.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<path d="M2150 3359.81L2150 3739.42" stroke="#888781" stroke-width="4.95" fill="none" />
+<path d="M2123.59 3716.31L2176.41 3663.5" stroke="#55595b" stroke-width="11.55" fill="none" />
+<g transform="translate(1150 3818.24) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">2000</text>
+</g>
+</g>
+<path d="M2680 2150L3360 2150" stroke="#888781" stroke-width="4.95" fill="none" />
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M2157.09 1449.32L3442.91 1449.32" stroke="#55595b" stroke-width="6.27" fill="none" />
+<path d="M2200 1700.19L2200 1399.81" stroke="#888781" stroke-width="4.95" fill="none" />
+<path d="M2173.59 1475.73L2226.41 1422.91" stroke="#55595b" stroke-width="11.55" fill="none" />
+<path d="M3400 1700.19L3400 1399.81" stroke="#888781" stroke-width="4.95" fill="none" />
+<path d="M3373.59 1475.73L3426.41 1422.91" stroke="#55595b" stroke-width="11.55" fill="none" />
+<g transform="translate(2800 1416.31) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="125.44" text-anchor="middle" fill="#292b2d" font-weight="400">1200</text>
+</g>
+</g>
+</g>
+</svg>
+

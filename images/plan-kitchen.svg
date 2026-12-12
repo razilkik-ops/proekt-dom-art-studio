@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 2100 1400" role="img" aria-labelledby="name summary">
+<title id="name">Кухня с островом. План расстановки мебели</title>
+<desc id="summary">Пример кухни 6000 на 4200 миллиметров. Вдоль стены высокий шкаф, мойка, варочная панель и второй шкаф. Напротив них остров 2700 на 1000 миллиметров с тремя табуретами.</desc>
+<rect width="2100" height="1400" fill="#ffffff"/>
+<g transform="translate(314.29 185) scale(0.24523809523809523)" >
+<!-- Схема раскладки напольного покрытия -->
+<path d="M0 0H6000M1650 0V220M3300 0V220M4950 0V220M0 220H6000M1100 220V440M2750 220V440M4400 220V440M0 440H6000M550 440V660M2200 440V660M3850 440V660M5500 440V660M0 660H6000M1650 660V880M3300 660V880M4950 660V880M0 880H6000M1100 880V1100M2750 880V1100M4400 880V1100M0 1100H6000M550 1100V1320M2200 1100V1320M3850 1100V1320M5500 1100V1320M0 1320H6000M1650 1320V1540M3300 1320V1540M4950 1320V1540M0 1540H6000M1100 1540V1760M2750 1540V1760M4400 1540V1760M0 1760H6000M550 1760V1980M2200 1760V1980M3850 1760V1980M5500 1760V1980M0 1980H6000M1650 1980V2200M3300 1980V2200M4950 1980V2200M0 2200H6000M1100 2200V2420M2750 2200V2420M4400 2200V2420M0 2420H6000M550 2420V2640M2200 2420V2640M3850 2420V2640M5500 2420V2640M0 2640H6000M1650 2640V2860M3300 2640V2860M4950 2640V2860M0 2860H6000M1100 2860V3080M2750 2860V3080M4400 2860V3080M0 3080H6000M550 3080V3300M2200 3080V3300M3850 3080V3300M5500 3080V3300M0 3300H6000M1650 3300V3520M3300 3300V3520M4950 3300V3520M0 3520H6000M1100 3520V3740M2750 3520V3740M4400 3520V3740M0 3740H6000M550 3740V3960M2200 3740V3960M3850 3740V3960M5500 3740V3960M0 3960H6000M1650 3960V4180M3300 3960V4180M4950 3960V4180M0 4180H6000M1100 4180V4200M2750 4180V4200M4400 4180V4200" stroke="#e6e3dd" stroke-width="5.1" fill="none" />
+<!-- Стены, проход, остекление с правой стороны -->
+<rect x="-179.42" y="-179.42" width="6358.83" height="179.42" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="-179.42" y="0" width="179.42" height="4200" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="6000" y="0" width="179.42" height="700" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="6000" y="3850" width="179.42" height="350" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<g transform="matrix(0 1 1 0 0 0)" >
+<rect x="700" y="6000" width="3150" height="179.42" rx="0" fill="#ffffff" stroke="#292b2d" stroke-width="9.79" />
+<rect x="700" y="6035.88" width="3150" height="107.65" rx="0" fill="#edf0f0" stroke="#55595b" stroke-width="8.16" />
+<path d="M700 6089.71L3850 6089.71" stroke="#55595b" stroke-width="8.16" fill="none" />
+<rect x="680" y="6035.88" width="40" height="107.65" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="1730" y="6035.88" width="40" height="107.65" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="2780" y="6035.88" width="40" height="107.65" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="3830" y="6035.88" width="40" height="107.65" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+</g>
+<rect x="-179.42" y="4200" width="529.42" height="179.42" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<rect x="2150" y="4200" width="4029.42" height="179.42" rx="0" fill="#292b2d" stroke="#292b2d" stroke-width="4.08" />
+<path d="M350 4200L2150 4200" stroke="#888781" stroke-width="7.34" fill="none" stroke-dasharray="53.01 32.62"/>
+<!-- Колонны вдоль торцевой стены, рабочая поверхность и встроенные модули -->
+<rect x="0" y="0" width="6000" height="650" rx="0" fill="#f6f5f2" stroke="#292b2d" stroke-width="15.5" />
+<rect x="0" y="0" width="600" height="650" rx="0" fill="#f2dfbe" stroke="#b1792b" stroke-width="12.64" />
+<rect x="23" y="24" width="554" height="571" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="7.75" />
+<path d="M23 24L577 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<path d="M577 24L23 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<rect x="600" y="0" width="600" height="650" rx="0" fill="#f2dfbe" stroke="#b1792b" stroke-width="12.64" />
+<rect x="623" y="24" width="554" height="571" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="7.75" />
+<path d="M623 24L1177 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<path d="M1177 24L623 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<rect x="1200" y="0" width="600" height="650" rx="0" fill="#f2dfbe" stroke="#b1792b" stroke-width="12.64" />
+<rect x="1223" y="24" width="554" height="571" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="7.75" />
+<path d="M1223 24L1777 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<path d="M1777 24L1223 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<rect x="5400" y="0" width="600" height="650" rx="0" fill="#f2dfbe" stroke="#b1792b" stroke-width="12.64" />
+<rect x="5423" y="24" width="554" height="571" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="7.75" />
+<path d="M5423 24L5977 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<path d="M5977 24L5423 595" stroke="#c5aa7b" stroke-width="7.34" fill="none" />
+<path d="M1800 612L5400 612" stroke="#55595b" stroke-width="8.16" fill="none" />
+<rect x="1806" y="3" width="588" height="346" rx="0" fill="none" stroke="#888781" stroke-width="6.52" stroke-dasharray="53.01 32.62"/>
+<rect x="2406" y="3" width="588" height="346" rx="0" fill="none" stroke="#888781" stroke-width="6.52" stroke-dasharray="53.01 32.62"/>
+<rect x="3006" y="3" width="588" height="346" rx="0" fill="none" stroke="#888781" stroke-width="6.52" stroke-dasharray="53.01 32.62"/>
+<rect x="3606" y="3" width="588" height="346" rx="0" fill="none" stroke="#888781" stroke-width="6.52" stroke-dasharray="53.01 32.62"/>
+<rect x="4206" y="3" width="588" height="346" rx="0" fill="none" stroke="#888781" stroke-width="6.52" stroke-dasharray="53.01 32.62"/>
+<rect x="4806" y="3" width="588" height="346" rx="0" fill="none" stroke="#888781" stroke-width="6.52" stroke-dasharray="53.01 32.62"/>
+<!-- Мойка, смеситель и варочная панель -->
+<rect x="2750" y="117" width="675" height="440" rx="30" fill="#ffffff" stroke="#55595b" stroke-width="15.09" />
+<rect x="2776" y="141" width="623" height="392" rx="21" fill="#f6f5f2" stroke="#888781" stroke-width="8.16" />
+<circle cx="3088" cy="333" r="37" fill="none" stroke="#55595b" stroke-width="8.16" />
+<circle cx="3088" cy="333" r="16" fill="#55595b" stroke="#292b2d" stroke-width="4.08" />
+<circle cx="3088" cy="70" r="30" fill="#fff9ee" stroke="#292b2d" stroke-width="9.79" />
+<rect x="3072" y="60" width="32" height="158" rx="12" fill="#ffffff" stroke="#292b2d" stroke-width="9.79" />
+<path d="M3118 69L3167 69" stroke="#55595b" stroke-width="20.39" fill="none" />
+<rect x="4280" y="63" width="780" height="520" rx="18" fill="#e1e1dc" stroke="#55595b" stroke-width="13.46" />
+<circle cx="4436" cy="193" r="85" fill="#ffffff" stroke="#292b2d" stroke-width="8.97" />
+<circle cx="4436" cy="193" r="68" fill="none" stroke="#888781" stroke-width="6.52" />
+<circle cx="4436" cy="430" r="110" fill="#ffffff" stroke="#292b2d" stroke-width="8.97" />
+<circle cx="4436" cy="430" r="93" fill="none" stroke="#888781" stroke-width="6.52" />
+<circle cx="4900" cy="194" r="103" fill="#ffffff" stroke="#292b2d" stroke-width="8.97" />
+<circle cx="4900" cy="194" r="86" fill="none" stroke="#888781" stroke-width="6.52" />
+<circle cx="4900" cy="431" r="86" fill="#ffffff" stroke="#292b2d" stroke-width="8.97" />
+<circle cx="4900" cy="431" r="69" fill="none" stroke="#888781" stroke-width="6.52" />
+<circle cx="4667" cy="173" r="20" fill="none" stroke="#55595b" stroke-width="8.16" />
+<circle cx="4667" cy="268" r="20" fill="none" stroke="#55595b" stroke-width="8.16" />
+<circle cx="4667" cy="363" r="20" fill="none" stroke="#55595b" stroke-width="8.16" />
+<circle cx="4667" cy="458" r="20" fill="none" stroke="#55595b" stroke-width="8.16" />
+<circle cx="2085" cy="272" r="149" fill="#fff9ee" stroke="#b1792b" stroke-width="8.97" />
+<circle cx="2085" cy="272" r="117" fill="none" stroke="#c5aa7b" stroke-width="7.34" />
+<circle cx="2030" cy="251" r="38" fill="#f2dfbe" stroke="#b1792b" stroke-width="5.71" />
+<circle cx="2102" cy="218" r="38" fill="#f2dfbe" stroke="#b1792b" stroke-width="5.71" />
+<circle cx="2067" cy="317" r="38" fill="#f2dfbe" stroke="#b1792b" stroke-width="5.71" />
+<circle cx="2145" cy="303" r="38" fill="#f2dfbe" stroke="#b1792b" stroke-width="5.71" />
+<!-- Кухонный остров с тремя посадочными местами -->
+<rect x="1950" y="1850" width="2700" height="1000" rx="10" fill="#f2dfbe" stroke="#b1792b" stroke-width="16.31" />
+<rect x="1992" y="1850" width="2616" height="1000" rx="0" fill="#fff7e6" stroke="#b1792b" stroke-width="9.79" />
+<rect x="1992" y="2460" width="2616" height="390" rx="0" fill="#f9e9c9" stroke="none" stroke-width="0" />
+<path d="M1992 2460L4608 2460" stroke="#b1792b" stroke-width="8.16" fill="none" stroke-dasharray="53.01 32.62"/>
+<path d="M2646 1850L2646 2460" stroke="#c5aa7b" stroke-width="6.93" fill="none" stroke-dasharray="53.01 32.62"/>
+<path d="M3300 1850L3300 2460" stroke="#c5aa7b" stroke-width="6.93" fill="none" stroke-dasharray="53.01 32.62"/>
+<path d="M3954 1850L3954 2460" stroke="#c5aa7b" stroke-width="6.93" fill="none" stroke-dasharray="53.01 32.62"/>
+<circle cx="4160" cy="2200" r="139.32" fill="#f2dfbe" stroke="#b1792b" stroke-width="9.79" />
+<g transform="translate(4160 2200) rotate(0)" >
+<path d="M0 0 Q-106.92 -138.7 0 -288.96 Q95.36 -158.93 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -190.71" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(4160 2200) rotate(51.43)" >
+<path d="M0 0 Q-93.79 -121.68 0 -253.5 Q83.65 -139.42 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -167.31" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(4160 2200) rotate(102.86)" >
+<path d="M0 0 Q-84.49 -109.61 0 -228.35 Q75.36 -125.59 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -150.71" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(4160 2200) rotate(154.29)" >
+<path d="M0 0 Q-100.32 -130.14 0 -271.13 Q89.47 -149.12 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -178.95" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(4160 2200) rotate(205.71)" >
+<path d="M0 0 Q-105.02 -136.24 0 -283.83 Q93.66 -156.11 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -187.33" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(4160 2200) rotate(257.14)" >
+<path d="M0 0 Q-87.82 -113.93 0 -237.35 Q78.33 -130.54 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -156.65" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(4160 2200) rotate(308.57)" >
+<path d="M0 0 Q-88.13 -114.33 0 -238.18 Q78.6 -131 0 0Z" stroke="#b1792b" stroke-width="7.75" fill="#fff9ee" />
+<path d="M0 0L0 -157.2" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<circle cx="3360" cy="2320" r="173" fill="#f2dfbe" stroke="#b1792b" stroke-width="10.6" />
+<circle cx="3360" cy="2320" r="144" fill="#fff9ee" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="3360" cy="2320" r="108" fill="none" stroke="#c5aa7b" stroke-width="6.52" />
+<g transform="translate(2420 2090) rotate(-7)" >
+<rect x="0" y="0" width="246" height="325" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="8.16" />
+<path d="M29.52 0L29.52 325" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(2520 2010) rotate(9)" >
+<rect x="0" y="0" width="237" height="318" rx="0" fill="#fff9ee" stroke="#b1792b" stroke-width="8.16" />
+<path d="M28.44 0L28.44 318" stroke="#b1792b" stroke-width="5.71" fill="none" />
+</g>
+<g transform="translate(2480 3010)" >
+<rect x="-190" y="-166" width="380" height="332" rx="12" fill="none" stroke="#b1792b" stroke-width="10.6" />
+<circle cx="-171" cy="-144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="-171" cy="144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="171" cy="-144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="171" cy="144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<path d="M-235 -114Q-235 -166 -178 -153Q0 -115 178 -153Q235 -166 235 -114V114Q235 166 178 153Q0 115 -178 153Q-235 166 -235 114Z" stroke="#b1792b" stroke-width="13.86" fill="#f2dfbe" />
+<path d="M-198 -104Q0 -61 198 -104M-198 104Q0 61 198 104" stroke="#c5aa7b" stroke-width="7.75" fill="none" />
+</g>
+<g transform="translate(3300 3010)" >
+<rect x="-190" y="-166" width="380" height="332" rx="12" fill="none" stroke="#b1792b" stroke-width="10.6" />
+<circle cx="-171" cy="-144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="-171" cy="144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="171" cy="-144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="171" cy="144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<path d="M-235 -114Q-235 -166 -178 -153Q0 -115 178 -153Q235 -166 235 -114V114Q235 166 178 153Q0 115 -178 153Q-235 166 -235 114Z" stroke="#b1792b" stroke-width="13.86" fill="#f2dfbe" />
+<path d="M-198 -104Q0 -61 198 -104M-198 104Q0 61 198 104" stroke="#c5aa7b" stroke-width="7.75" fill="none" />
+</g>
+<g transform="translate(4120 3010)" >
+<rect x="-190" y="-166" width="380" height="332" rx="12" fill="none" stroke="#b1792b" stroke-width="10.6" />
+<circle cx="-171" cy="-144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="-171" cy="144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="171" cy="-144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<circle cx="171" cy="144" r="35" fill="#f2dfbe" stroke="#b1792b" stroke-width="8.16" />
+<path d="M-235 -114Q-235 -166 -178 -153Q0 -115 178 -153Q235 -166 235 -114V114Q235 166 178 153Q0 115 -178 153Q-235 166 -235 114Z" stroke="#b1792b" stroke-width="13.86" fill="#f2dfbe" />
+<path d="M-198 -104Q0 -61 198 -104M-198 104Q0 61 198 104" stroke="#c5aa7b" stroke-width="7.75" fill="none" />
+</g>
+<!-- Размерные линии, мм -->
+<path d="M-53.01 -407.77L6053.01 -407.77" stroke="#55595b" stroke-width="7.75" fill="none" />
+<path d="M0 -220.19L0 -468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M-32.62 -375.15L32.62 -440.39" stroke="#55595b" stroke-width="14.27" fill="none" />
+<path d="M1800 -220.19L1800 -468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M1767.38 -375.15L1832.62 -440.39" stroke="#55595b" stroke-width="14.27" fill="none" />
+<text x="900" y="-448.54" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">1800</text>
+<path d="M5400 -220.19L5400 -468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M5367.38 -375.15L5432.62 -440.39" stroke="#55595b" stroke-width="14.27" fill="none" />
+<text x="3600" y="-448.54" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">3600</text>
+<path d="M6000 -220.19L6000 -468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M5967.38 -375.15L6032.62 -440.39" stroke="#55595b" stroke-width="14.27" fill="none" />
+<text x="5700" y="-448.54" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">600</text>
+<path d="M-53.01 4607.77L6053.01 4607.77" stroke="#e1961b" stroke-width="11.42" fill="none" />
+<path d="M0 4420.19L0 4668.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M-32.62 4640.39L32.62 4575.15" stroke="#e1961b" stroke-width="19.57" fill="none" />
+<path d="M6000 4420.19L6000 4668.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M5967.38 4640.39L6032.62 4575.15" stroke="#e1961b" stroke-width="19.57" fill="none" />
+<text x="3000" y="4781.8" font-family="Arial, Helvetica, sans-serif" font-size="175.34" text-anchor="middle" fill="#292b2d" font-weight="600">6000</text>
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M-53.01 -407.77L4253.01 -407.77" stroke="#e1961b" stroke-width="11.42" fill="none" />
+<path d="M0 -220.19L0 -468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M-32.62 -375.15L32.62 -440.39" stroke="#e1961b" stroke-width="19.57" fill="none" />
+<path d="M4200 -220.19L4200 -468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M4167.38 -375.15L4232.62 -440.39" stroke="#e1961b" stroke-width="19.57" fill="none" />
+<g transform="translate(2100 -448.54) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="175.34" text-anchor="middle" fill="#292b2d" font-weight="600">4200</text>
+</g>
+</g>
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M-53.01 6407.77L4253.01 6407.77" stroke="#55595b" stroke-width="7.75" fill="none" />
+<path d="M0 6220.19L0 6468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M-32.62 6440.39L32.62 6375.15" stroke="#55595b" stroke-width="14.27" fill="none" />
+<path d="M700 6220.19L700 6468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M667.38 6440.39L732.62 6375.15" stroke="#55595b" stroke-width="14.27" fill="none" />
+<g transform="translate(350 6566.31) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">700</text>
+</g>
+<path d="M3850 6220.19L3850 6468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M3817.38 6440.39L3882.62 6375.15" stroke="#55595b" stroke-width="14.27" fill="none" />
+<g transform="translate(2275 6566.31) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">3150</text>
+</g>
+<path d="M4200 6220.19L4200 6468.93" stroke="#aaa69c" stroke-width="6.12" fill="none" />
+<path d="M4167.38 6440.39L4232.62 6375.15" stroke="#55595b" stroke-width="14.27" fill="none" />
+<g transform="translate(4025 6566.31) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">350</text>
+</g>
+</g>
+<g transform="matrix(0 1 1 0 0 0)" >
+<path d="M596.99 1603.4L2903.01 1603.4" stroke="#55595b" stroke-width="7.75" fill="none" />
+<path d="M650 1925.53L650 1542.23" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M617.38 1636.02L682.62 1570.78" stroke="#55595b" stroke-width="14.27" fill="none" />
+<path d="M1850 1925.53L1850 1542.23" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M1817.38 1636.02L1882.62 1570.78" stroke="#55595b" stroke-width="14.27" fill="none" />
+<g transform="translate(1250 1562.62) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">1200</text>
+</g>
+<path d="M2850 1925.53L2850 1542.23" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M2817.38 1636.02L2882.62 1570.78" stroke="#55595b" stroke-width="14.27" fill="none" />
+<g transform="translate(2350 1562.62) scale(-1 1)" >
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">1000</text>
+</g>
+</g>
+<path d="M1896.99 1589.03L4703.01 1589.03" stroke="#55595b" stroke-width="7.75" fill="none" />
+<path d="M1950 1825.53L1950 1527.86" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M1917.38 1621.65L1982.62 1556.41" stroke="#55595b" stroke-width="14.27" fill="none" />
+<path d="M4650 1825.53L4650 1527.86" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M4617.38 1621.65L4682.62 1556.41" stroke="#55595b" stroke-width="14.27" fill="none" />
+<text x="3300" y="1548.25" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">2700</text>
+<path d="M4596.99 2512.04L6053.01 2512.04" stroke="#55595b" stroke-width="7.75" fill="none" />
+<path d="M4650 2324.47L4650 2573.2" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M4617.38 2544.66L4682.62 2479.42" stroke="#55595b" stroke-width="14.27" fill="none" />
+<path d="M6000 2324.47L6000 2573.2" stroke="#888781" stroke-width="6.12" fill="none" />
+<path d="M5967.38 2544.66L6032.62 2479.42" stroke="#55595b" stroke-width="14.27" fill="none" />
+<text x="5325" y="2670.58" font-family="Arial, Helvetica, sans-serif" font-size="154.95" text-anchor="middle" fill="#292b2d" font-weight="400">1350</text>
+</g>
+</svg>
+

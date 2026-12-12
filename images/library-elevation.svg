@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="-96 -46 4992 3328" role="img" aria-labelledby="name summary">
+  <title id="name">Стеллаж с письменным столом. Вид спереди</title>
+  <desc id="summary">Пример развёртки размером 4000 на 2650 миллиметров. Стол на высоте 750 миллиметров. По бокам два шкафа шириной по 900 миллиметров. Ширина рабочей ниши 2200 миллиметров.</desc>
+  <style>
+    .outline { fill: none; stroke: #222629; stroke-width: 10 }
+    .join { fill: none; stroke: #42474a; stroke-width: 6 }
+    .fine { fill: none; stroke: #73797d; stroke-width: 4 }
+    .hidden { fill: none; stroke: #858b8e; stroke-width: 4; stroke-dasharray: 26 15 }
+    .guide { fill: none; stroke: #858b8e; stroke-width: 4.5 }
+    .measure { fill: none; stroke: #33383a; stroke-width: 4 }
+    .tick { fill: none; stroke: #33383a; stroke-width: 8 }
+    .total { fill: none; stroke: #ed9900; stroke-width: 7 }
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 100px; text-anchor: middle; fill: #2e3235 }
+    .em { font-size: 114px; font-weight: bold; fill: #161819 }
+  </style>
+  <rect x="-96" y="-46" width="4992" height="3328" fill="#fff"/>
+  <g transform="translate(400 300)">
+    <!-- Наружный контур, стойки и открытая полка над рабочим местом -->
+    <path fill="#f3f4f4" d="M0 0H4000V2650H3100V2028H900V2650H0Z"/>
+    <path fill="#fff" d="M900 1140H3100V1900H900Z"/>
+    <path class="outline" d="M0 0H4000V2650H3100V2028H900V2650H0Z"/>
+    <path class="join" d="M36 2650V36H3964V2650M864 36V2650M900 36V1900M3100 36V1900M3136 36V2650M1982 36V1104M2018 36V1104"/>
+    <path class="fine" d="M47 48H853V343M911 48H1971V343M2029 48H3089V343M3147 48H3953V343"/>
+    <!-- Полки с шагом 380 мм -->
+    <g fill="#e1e3e3" stroke="#42474a" stroke-width="6">
+      <path d="M36 344H864V380H36ZM900 344H1982V380H900ZM2018 344H3100V380H2018ZM3136 344H3964V380H3136Z"/>
+      <path d="M36 724H864V760H36ZM900 724H1982V760H900ZM2018 724H3100V760H2018ZM3136 724H3964V760H3136Z"/>
+      <path d="M36 1104H864V1140H36ZM900 1104H3100V1140H900ZM3136 1104H3964V1140H3136Z"/>
+      <path d="M36 1484H864V1520H36ZM3136 1484H3964V1520H3136Z"/>
+      <path d="M36 1864H864V1900H36ZM3136 1864H3964V1900H3136Z"/>
+    </g>
+    <!-- Задние кромки открытых ячеек -->
+    <path class="fine" d="M47 391H853M911 391H1971M2029 391H3089M3147 391H3953M47 771H853M911 771H1971M2029 771H3089M3147 771H3953M47 1151H853M3147 1151H3953M47 1531H853M3147 1531H3953"/>
+    <path class="outline" d="M900 1900V1140H3100V1900"/>
+    <!-- Столешница и фасады трёх ящиков -->
+    <path fill="#eceded" stroke="#222629" stroke-width="9" d="M900 1900H3100V2028H900Z"/>
+    <path class="join" d="M900 1936H3100M900 1947H3100M1400 1936V2028M2600 1936V2028"/>
+    <path class="fine" d="M1110 1967L1150 2008L1190 1967M1960 1967L2000 2008L2040 1967M2810 1967L2850 2008L2890 1967"/>
+    <!-- Закрытые тумбы и линии открывания фасадов -->
+    <path fill="#ededed" stroke="#42474a" stroke-width="6" d="M36 1910H864V2560H36ZM3136 1910H3964V2560H3136Z"/>
+    <path class="hidden" d="M445 1918L43 2235L445 2552M455 1918L857 2235L455 2552M3545 1918L3143 2235L3545 2552M3555 1918L3957 2235L3555 2552"/>
+    <path class="join" d="M450 1910V2560M3550 1910V2560"/>
+    <path fill="#d9dcdd" stroke="#42474a" stroke-width="6" d="M36 2560H864V2650H36ZM3136 2560H3964V2650H3136Z"/>
+    <path class="fine" d="M36 2574H864M3136 2574H3964"/>
+    <path class="outline" d="M-78 2650H4078"/>
+    <!-- Размеры по осям секций -->
+    <path class="guide" d="M0 -32V-183M900 -32V-183M2000 -32V-183M3100 -32V-183M4000 -32V-183"/>
+    <path class="measure" d="M-45 -135H4045"/>
+    <path class="tick" d="M-25 -110L25 -160M875 -110L925 -160M1975 -110L2025 -160M3075 -110L3125 -160M3975 -110L4025 -160"/>
+    <text x="450" y="-164">900</text>
+    <text x="1450" y="-164">1100</text>
+    <text x="2550" y="-164">1100</text>
+    <text x="3550" y="-164">900</text>
+    <!-- Размеры рабочей ниши и ящиков -->
+    <path class="guide" d="M900 2060V2528M1400 2060V2300M2600 2060V2300M3100 2060V2528"/>
+    <path class="measure" d="M900 2250H3100M900 2480H3100"/>
+    <path class="tick" d="M875 2275L925 2225M1375 2275L1425 2225M2575 2275L2625 2225M3075 2275L3125 2225M875 2505L925 2455M3075 2505L3125 2455"/>
+    <text x="1150" y="2218">500</text>
+    <text x="2000" y="2218">1200</text>
+    <text x="2850" y="2218">500</text>
+    <text x="2000" y="2448">2200</text>
+    <!-- Высоты -->
+    <path class="guide" d="M4030 0H4260M4030 380H4260M4030 760H4260M4030 1140H4260M4030 1900H4260M4080 2650H4260"/>
+    <path class="measure" d="M4210 -45V2695"/>
+    <path class="tick" d="M4185 25L4235 -25M4185 405L4235 355M4185 785L4235 735M4185 1165L4235 1115M4185 1925L4235 1875M4185 2675L4235 2625"/>
+    <g transform="translate(4175 0) rotate(-90)">
+      <text x="-190">380</text>
+      <text x="-570">380</text>
+      <text x="-950">380</text>
+      <text x="-1520">760</text>
+      <text x="-2275">750</text>
+    </g>
+    <!-- Габариты -->
+    <path class="guide" d="M-32 0H-196M-80 2650H-196M0 2680V2886M4000 2680V2886"/>
+    <path class="total" d="M-149 -43V2693M-174 25L-124 -25M-174 2675L-124 2625M-45 2835H4045M-25 2860L25 2810M3975 2860L4025 2810"/>
+    <text class="em" transform="translate(-185 1325) rotate(-90)">2650</text>
+    <text class="em" x="2000" y="2800">4000</text>
+  </g>
+</svg>
