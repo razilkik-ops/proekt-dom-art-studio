@@ -42,7 +42,6 @@ Error generating stack: `+u.message+`
 <div class="wrap header-row">
 <a class="brand" href="/" aria-label="Проектирование и дизайн — главная">
 <img src="/logo.svg" alt="" width="56" height="46">
-<span>Проектирование и дизайн</span>
 </a>
 <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню">
 <img src="/icons/menu.svg" alt="" width="25" height="25">
@@ -72,7 +71,6 @@ Error generating stack: `+u.message+`
 <div class="wrap footer-row">
 <a class="brand" href="/" aria-label="Проектирование и дизайн — главная">
 <img src="/logo.svg" alt="" width="56" height="46">
-<span>Проектирование и дизайн</span>
 </a>
 <div class="company-info">
 <strong>Пример реквизитов</strong>
